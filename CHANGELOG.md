@@ -1,3 +1,7 @@
+## Unreleased
+
+- Align the minimum Dart (3.10) and Flutter (3.38.1) versions with the existing plugin dependencies. This also fixes constant widget compilation on Flutter 3.50.
+
 ## 2.1.2
 
 - Fix the issue where submit button stuck behind keyboard in apps with persistent bottom navigation bar.
