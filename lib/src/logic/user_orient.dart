@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/cupertino.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:userorient_flutter/src/logic/feedback_meta_data.dart';
 import 'package:userorient_flutter/src/models/comment.dart';

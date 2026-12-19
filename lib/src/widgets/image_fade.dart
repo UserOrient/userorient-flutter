@@ -254,7 +254,7 @@ class _ImageFadeState extends State<ImageFade> with TickerProviderStateMixin {
       _ImageResolver resolver = _resolver!;
       front = AnimatedBuilder(
         animation: resolver.notifier,
-        builder: (_, __) => widget.loadingBuilder!(
+        builder: (_, _) => widget.loadingBuilder!(
           context,
           resolver.notifier.value,
           resolver.chunkEvent,
