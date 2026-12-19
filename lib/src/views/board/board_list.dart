@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:userorient_flutter/src/logic/user_orient.dart';
 import 'package:userorient_flutter/src/models/feature.dart';
@@ -26,7 +26,7 @@ class BoardList extends StatelessWidget {
               ),
               shrinkWrap: true,
               physics: const NeverScrollableScrollPhysics(),
-              cacheExtent: features.length * 80,
+              scrollCacheExtent: ScrollCacheExtent.pixels(features.length * 80),
               itemCount: features.length,
               itemBuilder: (context, index) {
                 final Feature feature = features[index];
